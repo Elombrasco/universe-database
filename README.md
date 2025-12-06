@@ -64,9 +64,13 @@ psql -U postgres -d universe
 ## Query the tables to explore relationships:
 
 SELECT * FROM galaxy;
+
 SELECT * FROM star;
+
 SELECT * FROM planet;
+
 SELECT * FROM moon;
+
 SELECT * FROM comet;
 
 ## Project Author
